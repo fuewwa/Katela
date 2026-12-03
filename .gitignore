@@ -23,6 +23,7 @@ iso/bin/test
 *.patch
 *.diff
 *.log
+*.kdev4
 
 # archives
 *.tar
